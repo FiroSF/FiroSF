@@ -46,8 +46,8 @@ I'm [osu! player](https://osu.ppy.sh/users/9809910).
 
 [![CodeForces Profile](https://cf.leed.at?id=Firo_SF)](https://codeforces.com/profile/Firo_SF)
 
-[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=cmgjol010)](https://solved.ac/cmgjol010)
-[![Daily solved.ac stats](http://mazandi.herokuapp.com/api?handle=cmgjol010&theme=dark)](https://solved.ac/profile/cmgjol010)
+[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=Firo_SF)](https://solved.ac/Firo_SF)
+[![Daily solved.ac stats](http://mazandi.herokuapp.com/api?handle=Firo_SF&theme=dark)](https://solved.ac/profile/Firo_SF)
 ## ⚡SF (Sanshin_SF / Firo_SF)
 
 [<img src="./img/Sa@0.33x.png" width="240" height="270"/>](https://github.com/Sanshin-SF)[<img src="./img/F@0.33x.png" width="240" height="270"/>](https://github.com/FiroSF)
